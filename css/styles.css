@@ -1,0 +1,304 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  color: #111;
+}
+
+/* Контейнер */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.hero {
+  background: #1d4ed8; /* синій фон */
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  background: yellow;
+  color: black;
+  border: none;
+  padding: 12px 25px;
+  font-size: 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: orange;
+}
+/* Секція етапів */
+.steps {
+  background: #fff;
+  padding: 60px 20px;
+}
+
+.steps-flex {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.steps-text {
+  flex: 1 1 60%;
+}
+
+.steps-text h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.steps-note {
+  background: #facc15; /* жовтий блок */
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.steps-emoji {
+  flex: 1 1 30%;
+  text-align: center;
+}
+
+.steps-emoji img {
+  max-width: 200px;
+  animation: bounce 2s infinite; /* анімація */
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.big-emoji {
+  font-size: 120px; /* розмір смайлика */
+  display: inline-block;
+}
+/* Секція найкраща компанія */
+.best-company {
+  background: #1d4ed8; /* синій фон */
+  color: white;
+  padding: 60px 20px;
+}
+
+.company-flex {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 30px;
+}
+
+.company-text {
+  flex: 1 1 50%;
+}
+
+.company-text h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.company-text p {
+  margin-bottom: 15px;
+}
+
+.company-photo {
+  flex: 1 1 40%;
+  text-align: center;
+}
+
+.company-photo img {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+/* Секція Чому ми */
+.why-us {
+  padding: 60px 20px;
+}
+
+.why-us h2 {
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.why-card {
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.why-card .item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.why-card .icon {
+  font-size: 28px;
+  margin-right: 15px;
+  line-height: 1.2;
+}
+
+.why-card h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.why-card p {
+  font-size: 14px;
+  line-height: 1.4;
+  color: rgba(0,0,0,0.8);
+}
+
+/* Жовта картка */
+.why-card.yellow {
+  background: linear-gradient(180deg, #fde047, #facc15);
+  color: #111;
+}
+
+/* Синя картка */
+.why-card.blue {
+  background: linear-gradient(180deg, #3b82f6, #1d4ed8);
+  color: #fff;
+}
+
+.why-card.blue p {
+  color: rgba(255,255,255,0.9);
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.gallery {
+  margin: 50px auto;
+  max-width: 900px;
+  position: relative;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.gallery-track {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none; /* ховає скрол у Firefox */
+}
+
+.gallery-track::-webkit-scrollbar {
+  display: none; /* ховає скрол у Chrome */
+}
+
+.gallery-item {
+  min-width: 200px;
+  text-align: center;
+}
+
+.gallery-item img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.caption {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.gallery-btn {
+  background: #ffcc00;
+  border: none;
+  font-size: 24px;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+/* ===== Наш вклад ===== */
+.drupal {
+  padding: 60px 20px;
+}
+
+.drupal h2 {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 24px;
+}
+
+.drupal-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  border: 2px solid #3b82f6;
+  border-radius: 18px;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+.card .logo {
+  height: 28px;
+  margin-bottom: 12px;
+  object-fit: contain;
+}
+
+.card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  transition: color 0.3s ease;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.5;
+  transition: color 0.3s ease;
+}
+
+/* ефект при наведенні */
+.card:hover {
+  background: #1d4ed8;
+  color: #fff;
+  transform: translateY(-6px);
+}
+
+.card:hover h3,
+.card:hover p {
+  color: #fff;
+}
